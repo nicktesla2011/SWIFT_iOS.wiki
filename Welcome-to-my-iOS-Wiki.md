@@ -7,4 +7,11 @@ I began my career as a designer and illustrator and I will approach my tutorials
 We will explore Xcode 8.x (at the time of this publishing, Xcode is currently at 8.2.1.
 And Swift is currently at version 3.0
 
-**MacDown** is created as a simple-to-use editor for Markdown documents. I render your Markdown contents real-time into HTML, and display them in a preview panel.
+**Design** As I mentioned I am first and foremost a creative thinker and professional. I like to work with visual elements and then I like to add my code to tie up all of the loose ends.  
+Personally I find this approach to be the best since I am concentrating on **Form and Function** in my applications right from the start.  
+
+In the Design portion of the tutorials we will take a look at Xcode and how it is organized and then we will work on building a basic prototype app using Xcode's storyboards.
+
+**Step 1:** Understanding Xcode  
+**Step 2:** Storyboards and View Controllers  
+**Step 3:** 
