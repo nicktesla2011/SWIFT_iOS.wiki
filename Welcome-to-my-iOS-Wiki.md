@@ -14,4 +14,4 @@ In the Design portion of the tutorials we will take a look at Xcode and how it i
 
 **Step 1:** Understanding Xcode  
 **Step 2:** Storyboards and View Controllers  
-**Step 3:** 
+**Step 3:** Objects
